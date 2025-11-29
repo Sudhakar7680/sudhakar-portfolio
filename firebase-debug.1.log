@@ -1,0 +1,19 @@
+[debug] [2025-11-28T07:29:58.700Z] ----------------------------------------------------------------------
+[debug] [2025-11-28T07:29:58.702Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\kohir\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-28T07:29:58.702Z] CLI Version:   14.26.0
+[debug] [2025-11-28T07:29:58.703Z] Platform:      win32
+[debug] [2025-11-28T07:29:58.703Z] Node Version:  v20.16.0
+[debug] [2025-11-28T07:29:58.703Z] Time:          Fri Nov 28 2025 12:59:58 GMT+0530 (India Standard Time)
+[debug] [2025-11-28T07:29:58.703Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\kohir\OneDrive\Desktop\Sudhakar Portfolio
+

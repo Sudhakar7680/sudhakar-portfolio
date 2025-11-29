@@ -1,0 +1,68 @@
+.skill-card {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    background: black;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid rgb(77 101 131);
+    box-shadow: 0px 4px 10px rgba(255, 215, 0, 0.3);
+  }
+  
+  .skill-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .skill-card[data-animation="fade-left"] {
+    transform: translateX(-50px);
+  }
+  
+  .skill-card[data-animation="fade-right"] {
+    transform: translateX(50px);
+  }
+  
+  .skill-card[data-animation="fade-up"] {
+    transform: translateY(50px);
+  }
+  
+  .skill-card[data-animation="fade-down"] {
+    transform: translateY(-50px);
+  }
+  
+  .skill-card.visible[data-animation="fade-left"],
+  .skill-card.visible[data-animation="fade-right"],
+  .skill-card.visible[data-animation="fade-up"],
+  .skill-card.visible[data-animation="fade-down"] {
+    transform: translateX(0) translateY(0);
+  }
+  
+  .selected-skill {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 15px;
+    border-radius: 8px;
+    display: inline-block;
+    color: white;
+    border: 2px solid rgb(77 101 131);
+    box-shadow: 0px 4px 10px rgba(255, 215, 0, 0.3);
+  }
+  
+  @media (max-width: 768px) {
+    .row-cols-md-3 > * {
+      flex: 0 0 33.333%;
+      max-width: 33.333%;
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .row-cols-md-3 > * {
+      flex: 0 0 50%;
+      max-width: 50%;
+    }
+  }
+  

@@ -1,0 +1,18 @@
+.education-card {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out, box-shadow 0.5s ease-in-out;
+    border: 2px solid #00BFFF;
+    box-shadow: 0px 4px 10px rgba(0, 191, 255, 0.3);
+  }
+  
+  .education-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+  .education-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 6px 15px rgba(0, 191, 255, 0.5);
+  }
+  
